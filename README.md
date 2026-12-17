@@ -3,9 +3,6 @@
 
 I love > Developing useful software and building stuff in general.
 
-
-[![Angelina's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AngelinaBen&theme=tokyo-night)](https://github.com/AngelinaBen)
-
 ## GitHub Streak
 
 <p align="center">
