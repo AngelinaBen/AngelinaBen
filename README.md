@@ -13,9 +13,10 @@ I love > Developing useful software and building stuff in general.
 </p>
 
 ## Current Focus
-- Full Stack Developing
-- Neural nets
-- Open Source contribution
+- Java Development
+- Full Stack
+- DSA(Java)
+
 
 ## Let's Connect
 
